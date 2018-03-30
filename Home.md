@@ -16,7 +16,7 @@
 * Bit đầu tiên dùng làm bit dấu (dấu lượng)
 * Biểu diễn số âm theo nguyên tắc bù 2 và bias (quá k = 128bit)
 
-![Cách thức lưu trữ](Report/Locale.png)
+![Cách thức lưu trữ](Locale.png)
 
 ## CÁC PHƯƠNG PHÁP ĐỌC VÀO TỪ CHUỖI
 * Do số nguyên 16 byte quá lớn, nên ta chỉ có thể đọc vào từ chuỗi
@@ -24,10 +24,10 @@
 * Ta có 3 cách để đọc vào từ chuỗi:
 
 ### Đọc chuỗi cơ số 2 (binary)
-![doc co so 2](Report/asd)
+![doc co so 2](asd)
 
 ### Đọc chuỗi cơ số 16 (hex)
-![doc co so 16](Report/hexToBit.png)
+![doc co so 16](hexToBit.png)
 
 ### Đọc chuỗi cơ số 10
-![doc co so 10](Report/decToBit.png)
+![doc co so 10](decToBit.png)
